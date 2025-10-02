@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manajemen Keuangan Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>💰 Manajemen Keuangan Mahasiswa</h1>
+    </header>
+
+    <div class="container">
+        <h2>Input Transaksi</h2>
+        <form id="formTransaksi">
+            <input type="text" id="deskripsi" placeholder="Deskripsi" required>
+            <input type="number" id="jumlah" placeholder="Jumlah (Rp)" required>
+            <select id="kategori">
+                <option value="pemasukan">Pemasukan</option>
+                <option value="pengeluaran">Pengeluaran</option>
+                <option value="tabungan">Tabungan</option>
+                <option value="investasi">Investasi</option>
+            </select>
+            <button type="submit">Tambah</button>
+        </form>
+
+        <h2>Daftar Transaksi</h2>
+        <table id="tabelTransaksi">
+            <thead>
+                <tr>
+                    <th>Deskripsi</th>
+                    <th>Jumlah</th>
+                    <th>Kategori</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <h2>Rekap Keuangan</h2>
+        <div class="circle-container">
+            <div class="circle" id="circlePemasukan" style="--percent:0deg;">
+                <span id="labelPemasukan">0%</span>
+                <p>Pemasukan</p>
+            </div>
+            <div class="circle" id="circlePengeluaran" style="--percent:0deg;">
+                <span id="labelPengeluaran">0%</span>
+                <p>Pengeluaran</p>
+            </div>
+            <div class="circle" id="circleTabungan" style="--percent:0deg;">
+                <span id="labelTabungan">0%</span>
+                <p>Tabungan</p>
+            </div>
+            <div class="circle" id="circleInvestasi" style="--percent:0deg;">
+                <span id="labelInvestasi">0%</span>
+                <p>Investasi</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
